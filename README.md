@@ -2,7 +2,7 @@
 
 A beautiful, interactive PDF flipbook viewer that runs entirely in the browser â€” no server or backend needed. Upload any PDF and flip through it like a real book.
 
-**Live Demo:** https://[your-username].github.io/flipbook/
+**Live Demo:** https://ifti227i.github.io/flipbook/
 
 ---
 
@@ -27,7 +27,7 @@ A beautiful, interactive PDF flipbook viewer that runs entirely in the browser â
 Simply open the live link:
 
 ```
-https://[your-username].github.io/flipbook/
+https://ifti227i.github.io/flipbook/
 ```
 
 No installation required. Works in any modern browser.
@@ -36,7 +36,7 @@ No installation required. Works in any modern browser.
 
 1. **Clone the repository**
    ```bash
-   git clone https://github.com/[your-username]/flipbook.git
+   git clone https://github.com/ifti227i/flipbook.git
    cd flipbook
    ```
 
